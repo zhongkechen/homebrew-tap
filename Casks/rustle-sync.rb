@@ -1,6 +1,6 @@
 cask "rustle-sync" do
-  version "0.6.0"
-  sha256 "0f732fd42ed446c4c0a84fbe7e0ae9c6b0fb28ba226b0403269558a4e577d705"
+  version "0.6.1"
+  sha256 "33c02b1bc35d80e2736a377fab4d7b719f75dd5c030975c0f7a00d89191be3c0"
 
   url "https://github.com/zhongkechen/rustle-sync/releases/download/v#{version}/rustle-sync-#{version}-macos-arm64.dmg"
   name "Rustle Sync"
