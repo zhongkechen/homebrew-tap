@@ -1,8 +1,8 @@
 class RustleSyncCli < Formula
   desc "Peer-to-peer file synchronization daemon and CLI"
   homepage "https://github.com/zhongkechen/rustle-sync"
-  url "https://github.com/zhongkechen/rustle-sync/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "01e7676130de9af815cdd4d5c7dc94f38ef0810944e96517e3f010160e7c1b13"
+  url "https://github.com/zhongkechen/rustle-sync/archive/refs/tags/v0.6.1.tar.gz"
+  sha256 "326c03b2419f5fadcaea441601638aa520e8a24fe0f7e1f66952b3147d276b2a"
   license "MPL-2.0"
 
   depends_on "pkgconf" => :build
