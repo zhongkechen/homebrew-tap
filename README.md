@@ -2,7 +2,7 @@
 
 This tap distributes verified stable releases of [Rustle Sync](https://github.com/zhongkechen/rustle-sync). For preview builds, use [GitHub Releases](https://github.com/zhongkechen/rustle-sync/releases).
 
-**Availability** — Installation requires the corresponding file on the default branch. Until the first stable update is merged, this tap contains no installable packages.
+**Availability** — Both the Apple Silicon menu bar app cask and the standalone Rust CLI formula are published on the default branch starting with `v0.6.0`.
 
 | Package | Platform | File |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ To run the CLI as a background service, use `brew services start zhongkechen/tap
 
 ## 简体中文
 
-本仓库用于分发 Rustle Sync 稳定版。首个稳定版的安装文件合并前，以上安装命令暂不可用。预发布版请从 [GitHub Releases](https://github.com/zhongkechen/rustle-sync/releases) 下载。
+本仓库自 `v0.6.0` 起分发已验证的 Rustle Sync 稳定版（已提供菜单栏应用 cask 与独立 Rust CLI formula）。预发布版请从 [GitHub Releases](https://github.com/zhongkechen/rustle-sync/releases) 下载。
 
 Apple Silicon Mac 用户可安装菜单栏应用，它自带后台进程。需要在终端使用 `rustle-sync` 的 macOS 或 Linux 用户可安装独立 CLI，按需启用后台服务。同时运行两个进程时，请分别使用不同的状态目录和共享目录。
 
